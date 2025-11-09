@@ -1,0 +1,79 @@
+.admin-users {
+  padding: 20px 0;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.admin-header h1 {
+  font-size: 32px;
+  color: white;
+}
+
+.info-section {
+  margin-top: 30px;
+}
+
+.info-card {
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  padding: 25px;
+  border: 1px solid #333;
+}
+
+.info-card h3 {
+  color: white;
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.info-card p {
+  color: #b3b3b3;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.info-card ul {
+  color: #b3b3b3;
+  padding-left: 20px;
+  line-height: 1.8;
+}
+
+.info-card ul li {
+  margin-bottom: 8px;
+}
+
+.error-message {
+  background-color: #e50914;
+  color: white;
+  padding: 15px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.success-message {
+  background-color: #46d246;
+  color: white;
+  padding: 15px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .admin-header {
+    flex-direction: column;
+    gap: 15px;
+    align-items: stretch;
+  }
+  
+  .info-card {
+    padding: 15px;
+  }
+}
+

@@ -1,0 +1,192 @@
+.admin-requests {
+  padding: 20px 0;
+}
+
+.admin-requests h1 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: white;
+}
+
+.no-requests {
+  text-align: center;
+  padding: 60px 20px;
+  color: #888;
+}
+
+.no-requests p {
+  font-size: 18px;
+}
+
+.requests-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.request-card {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 20px;
+  transition: border-color 0.3s;
+}
+
+.request-card:hover {
+  border-color: #444;
+}
+
+.request-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.request-header h3 {
+  font-size: 20px;
+  color: white;
+}
+
+.request-meta {
+  color: #888;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.status-pending {
+  background-color: rgba(245, 197, 24, 0.2);
+  color: #f5c518;
+  border: 1px solid #f5c518;
+}
+
+.status-approved {
+  background-color: rgba(70, 211, 105, 0.2);
+  color: #46d369;
+  border: 1px solid #46d369;
+}
+
+.status-rejected {
+  background-color: rgba(229, 9, 20, 0.2);
+  color: #e50914;
+  border: 1px solid #e50914;
+}
+
+.status-issued {
+  background-color: rgba(70, 211, 105, 0.2);
+  color: #46d369;
+  border: 1px solid #46d369;
+}
+
+.status-returned {
+  background-color: rgba(136, 136, 136, 0.2);
+  color: #888;
+  border: 1px solid #888;
+}
+
+.request-details {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.detail-row {
+  display: flex;
+  gap: 15px;
+}
+
+.detail-label {
+  font-weight: 500;
+  color: #888;
+  min-width: 120px;
+}
+
+.detail-row span:last-child {
+  color: white;
+}
+
+.request-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #333;
+}
+
+.btn-approve {
+  background-color: #46d369;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.btn-approve:hover {
+  background-color: #54e070;
+}
+
+.btn-reject {
+  background-color: #e50914;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.btn-reject:hover {
+  background-color: #f40612;
+}
+
+.btn-issue {
+  background-color: #46d369;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.btn-issue:hover {
+  background-color: #54e070;
+}
+
+.btn-return {
+  background-color: #333;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.btn-return:hover {
+  background-color: #555;
+}
+
+@media (max-width: 768px) {
+  .request-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .detail-row {
+    flex-direction: column;
+    gap: 5px;
+  }
+  
+  .request-actions {
+    flex-direction: column;
+  }
+}
+
